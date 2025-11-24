@@ -1,0 +1,32 @@
+country: "America"
+language: "English"
+currency: "USD"
+greeting: "Hello! Welcome to America!"
+
+# 地域設定
+locale:
+  timezone: "America/New_York"
+  date_format: "MM/DD/YYYY"
+  number_format: "#,###.##"
+
+# 連絡先情報
+contact:
+  support_email: "support@example.com"
+  phone: "+1-555-123-4567"
+  business_hours:
+    start: "09:00"
+    end: "17:00"
+    timezone: "EST"
+
+# 機能フラグ
+features:
+  payment_methods:
+    - "credit_card"
+    - "paypal"
+    - "apple_pay"
+  beta_features:
+    new_dashboard: true
+    ai_chat: true
+  limits:
+    max_upload_size_mb: 500
+    max_requests_per_minute: 120

@@ -1,0 +1,32 @@
+country: "France"
+language: "French"
+currency: "EUR"
+greeting: "Bonjour! Bienvenue en France!"
+
+# 地域設定
+locale:
+  timezone: "Europe/Paris"
+  date_format: "DD/MM/YYYY"
+  number_format: "# ###,##"
+
+# 連絡先情報
+contact:
+  support_email: "support@example.fr"
+  phone: "+33-1-23-45-67-89"
+  business_hours:
+    start: "10:00"
+    end: "19:00"
+    timezone: "CET"
+
+# 機能フラグ
+features:
+  payment_methods:
+    - "credit_card"
+    - "sepa_transfer"
+    - "paypal"
+  beta_features:
+    new_dashboard: false
+    ai_chat: true
+  limits:
+    max_upload_size_mb: 200
+    max_requests_per_minute: 80

@@ -1,0 +1,32 @@
+country: "Japan"
+language: "Japanese"
+currency: "JPY"
+greeting: "こんにちは!日本へようこそ!"
+
+# 地域設定
+locale:
+  timezone: "Asia/Tokyo"
+  date_format: "YYYY年MM月DD日"
+  number_format: "#,###"
+
+# 連絡先情報
+contact:
+  support_email: "support@example.jp"
+  phone: "+81-3-1234-5678"
+  business_hours:
+    start: "09:00"
+    end: "18:00"
+    timezone: "JST"
+
+# 機能フラグ
+features:
+  payment_methods:
+    - "credit_card"
+    - "convenience_store"
+    - "bank_transfer"
+  beta_features:
+    new_dashboard: true
+    ai_chat: false
+  limits:
+    max_upload_size_mb: 100
+    max_requests_per_minute: 60
